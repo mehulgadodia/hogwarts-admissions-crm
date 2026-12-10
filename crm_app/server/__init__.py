@@ -1,0 +1,1 @@
+"""CRM Console server package."""
